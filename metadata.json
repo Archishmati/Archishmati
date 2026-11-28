@@ -1,0 +1,6 @@
+{
+  "name": "ELEGANCE — Luxury Fashion Boutique",
+  "description": "A luxury pastel fashion boutique featuring curated haute-atelier collections, live shopping bag, automated GST billing, persistent Cloud SQL order history, and instant PDF tax invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
