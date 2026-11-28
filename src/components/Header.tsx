@@ -20,13 +20,13 @@ export function Header({
   const firstName = user?.displayName?.split(' ')[0] || user?.email?.split('@')[0];
 
   return (
-    <header className="sticky top-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DED5]">
+    <header className="sticky top-0 z-40 bg-[#EEF5FB]/95 backdrop-blur-md border-b border-[#CADCEB]">
       <div className="max-w-[1280px] mx-auto px-6 sm:px-8 h-16 flex items-center justify-between gap-8">
         {/* Zone 1: Single-line brand wordmark */}
         <button
           type="button"
           onClick={() => onNavigate('boutique')}
-          className="font-editorial text-2xl sm:text-[26px] font-semibold tracking-[0.22em] text-[#261F1D] whitespace-nowrap shrink-0 cursor-pointer hover:text-[#8F6F3D] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4"
+          className="font-editorial text-2xl sm:text-[26px] font-semibold tracking-[0.22em] text-[#1B2A3B] whitespace-nowrap shrink-0 cursor-pointer hover:text-[#376086] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4"
         >
           ELEGANCE
         </button>
@@ -41,8 +41,8 @@ export function Header({
             onClick={() => onNavigate('boutique')}
             className={`py-1 whitespace-nowrap shrink-0 cursor-pointer transition-colors duration-200 border-b ${
               activePage === 'boutique'
-                ? 'text-[#261F1D] border-[#B08D57]'
-                : 'text-[#655B55] border-transparent hover:text-[#261F1D] hover:border-[#DFC2C8]'
+                ? 'text-[#1B2A3B] border-[#4A7BA7]'
+                : 'text-[#4F647A] border-transparent hover:text-[#1B2A3B] hover:border-[#9CC0DF]'
             }`}
           >
             Boutique
@@ -53,8 +53,8 @@ export function Header({
             onClick={() => onNavigate('billing')}
             className={`py-1 whitespace-nowrap shrink-0 cursor-pointer transition-colors duration-200 border-b ${
               activePage === 'billing'
-                ? 'text-[#261F1D] border-[#B08D57]'
-                : 'text-[#655B55] border-transparent hover:text-[#261F1D] hover:border-[#DFC2C8]'
+                ? 'text-[#1B2A3B] border-[#4A7BA7]'
+                : 'text-[#4F647A] border-transparent hover:text-[#1B2A3B] hover:border-[#9CC0DF]'
             }`}
           >
             Billing &amp; Invoice
@@ -67,7 +67,7 @@ export function Header({
                 void signOut();
               }}
               title={`Signed in as ${user.email || firstName}. Click to sign out.`}
-              className="hidden sm:inline-block py-1 text-[#655B55] hover:text-[#261F1D] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer border-b border-transparent hover:border-[#E6DED5]"
+              className="hidden sm:inline-block py-1 text-[#4F647A] hover:text-[#1B2A3B] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer border-b border-transparent hover:border-[#CADCEB]"
             >
               {firstName} · Sign Out
             </button>
@@ -77,7 +77,7 @@ export function Header({
               onClick={() => {
                 void signInWithGoogle();
               }}
-              className="hidden sm:inline-block py-1 text-[#655B55] hover:text-[#261F1D] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer border-b border-transparent hover:border-[#E6DED5]"
+              className="hidden sm:inline-block py-1 text-[#4F647A] hover:text-[#1B2A3B] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer border-b border-transparent hover:border-[#CADCEB]"
             >
               Sign In
             </button>
@@ -89,9 +89,9 @@ export function Header({
           <button
             type="button"
             onClick={onOpenBag}
-            className="inline-flex items-center gap-2.5 px-4 py-2 text-xs sm:text-sm font-medium bg-[#261F1D] text-[#FAF8F5] rounded-md hover:bg-[#3A2F2C] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer"
+            className="inline-flex items-center gap-2.5 px-4 py-2 text-xs sm:text-sm font-medium bg-[#1B2A3B] text-[#F4F9FD] rounded-md hover:bg-[#2A3F57] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer"
           >
-            <ShoppingBag className="w-4 h-4 text-[#DFC2C8]" aria-hidden="true" />
+            <ShoppingBag className="w-4 h-4 text-[#BDD6EC]" aria-hidden="true" />
             <span className="tabular-nums">Bag ({cartCount})</span>
           </button>
         </div>

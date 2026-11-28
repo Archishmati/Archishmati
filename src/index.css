@@ -5,20 +5,20 @@
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-ivory: #FAF8F5;
-  --color-ivory-deep: #F3EEE8;
-  --color-blush: #F6E9EC;
-  --color-blush-deep: #DFC2C8;
-  --color-lavender: #F0ECF6;
-  --color-lavender-deep: #CFC4DF;
-  --color-sage: #ECF2ED;
-  --color-sage-deep: #C5D4C8;
-  --color-champagne: #B08D57;
-  --color-champagne-dark: #8F6F3D;
-  --color-champagne-soft: #EFE6D5;
-  --color-espresso: #261F1D;
-  --color-taupe: #655B55;
-  --color-hairline: #E6DED5;
+  --color-ivory: #EEF5FB;
+  --color-ivory-deep: #E1EDF7;
+  --color-blush: #DCEAF7;
+  --color-blush-deep: #BDD6EC;
+  --color-lavender: #E7EEFA;
+  --color-lavender-deep: #C4D6EE;
+  --color-sage: #E5F0F5;
+  --color-sage-deep: #BBD3E0;
+  --color-champagne: #4A7BA7;
+  --color-champagne-dark: #376086;
+  --color-champagne-soft: #DCEAF7;
+  --color-espresso: #1B2A3B;
+  --color-taupe: #4F647A;
+  --color-hairline: #CADCEB;
 }
 
 @layer base {

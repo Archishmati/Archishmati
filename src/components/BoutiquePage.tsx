@@ -52,10 +52,10 @@ function BoutiqueImage({
       <div
         className={`w-full h-full bg-gradient-to-br ${fallbackBg} flex flex-col items-center justify-center p-6 text-center`}
       >
-        <span className="font-editorial text-2xl tracking-[0.22em] text-[#8F6F3D]">
+        <span className="font-editorial text-2xl tracking-[0.22em] text-[#376086]">
           ELEGANCE
         </span>
-        <span className="text-xs text-[#655B55] mt-2">{alt}</span>
+        <span className="text-xs text-[#4F647A] mt-2">{alt}</span>
       </div>
     );
   }
@@ -161,36 +161,36 @@ export function BoutiquePage({
     maxPrice < 30000;
 
   return (
-    <div className="bg-[#FAF8F5]">
+    <div className="bg-[#EEF5FB]">
       {/* Section 1: Storefront Split-Screen Hero */}
-      <section className="border-b border-[#E6DED5] bg-gradient-to-br from-[#FAF8F5] via-[#F6E9EC]/45 to-[#F0ECF6]/45">
+      <section className="border-b border-[#CADCEB] bg-gradient-to-br from-[#EEF5FB] via-[#E1EDF7]/90 to-[#D7E8F7]/80">
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-12 lg:py-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-between py-2">
               <div>
-                <p className="text-xs font-medium tracking-[0.18em] text-[#8F6F3D]">
+                <p className="text-xs font-medium tracking-[0.18em] text-[#376086]">
                   Spring &amp; Summer Atelier Capsule · Mumbai Pavilion
                 </p>
-                <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[56px] font-semibold leading-[1.06] text-[#261F1D] mt-4 max-w-xl">
+                <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[56px] font-semibold leading-[1.06] text-[#1B2A3B] mt-4 max-w-xl">
                   Soft silhouettes, tailored in silk and cashmere.
                 </h1>
-                <p className="text-base text-[#655B55] mt-5 leading-relaxed max-w-lg">
+                <p className="text-base text-[#4F647A] mt-5 leading-relaxed max-w-lg">
                   Six numbered editions rendered in blush pink, warm ivory, dusty lavender, sage organza, and champagne gold—each accompanied by transparent GST billing and instant PDF invoicing.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">
                   <a
                     href="#boutique-collection"
-                    className="inline-flex items-center gap-2.5 px-6 py-3 bg-[#261F1D] text-[#FAF8F5] text-sm font-medium rounded-md hover:bg-[#3A2F2C] transition-colors whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-2.5 px-6 py-3 bg-[#1B2A3B] text-[#F4F9FD] text-sm font-medium rounded-md hover:bg-[#2A3F57] transition-colors whitespace-nowrap shrink-0"
                   >
                     <span>Explore Collection</span>
-                    <ArrowDown className="w-4 h-4 text-[#DFC2C8]" aria-hidden="true" />
+                    <ArrowDown className="w-4 h-4 text-[#BDD6EC]" aria-hidden="true" />
                   </a>
                   {cartCount > 0 && (
                     <button
                       type="button"
                       onClick={onGoToBilling}
-                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-[#261F1D] border border-[#DFC2C8] bg-white/80 rounded-md hover:bg-[#F6E9EC]/60 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-[#1B2A3B] border border-[#BDD6EC] bg-white/85 rounded-md hover:bg-[#DCEAF7]/80 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                     >
                       <span>Go to Billing &amp; Invoice</span>
                     </button>
@@ -199,8 +199,8 @@ export function BoutiquePage({
               </div>
 
               {/* Pastel Palette Provenance Row */}
-              <div className="mt-10 pt-6 border-t border-[#E6DED5]">
-                <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#655B55]">
+              <div className="mt-10 pt-6 border-t border-[#CADCEB]">
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#4F647A]">
                   <span className="inline-flex items-center gap-2">
                     <span className="w-3 h-3 rounded-full bg-[#DFC2C8] border border-[#C9A4AC]" aria-hidden="true" />
                     Blush Pink
@@ -228,17 +228,17 @@ export function BoutiquePage({
             {/* Right Column: Editorial Lookbook Showcase */}
             <div className="lg:col-span-6 flex flex-col">
               {activeHeroLook && (
-                <div className="flex-1 flex flex-col bg-white border border-[#E6DED5] rounded-lg overflow-hidden">
-                  <div className="relative aspect-[4/3] lg:flex-1 lg:min-h-[360px] bg-[#F3EEE8] overflow-hidden">
+                <div className="flex-1 flex flex-col bg-white border border-[#CADCEB] rounded-lg overflow-hidden">
+                  <div className="relative aspect-[4/3] lg:flex-1 lg:min-h-[360px] bg-[#E1EDF7] overflow-hidden">
                     <BoutiqueImage
                       src={activeHeroLook.imageUrl}
                       alt={activeHeroLook.name}
                       tone={activeHeroLook.colorTone}
                       className="w-full h-full object-cover transition-transform duration-500"
                     />
-                    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#261F1D]/80 via-[#261F1D]/35 to-transparent p-5 sm:p-6 text-[#FAF8F5] flex items-end justify-between gap-4">
+                    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1B2A3B]/85 via-[#1B2A3B]/40 to-transparent p-5 sm:p-6 text-[#F4F9FD] flex items-end justify-between gap-4">
                       <div>
-                        <p className="text-xs text-[#EFE6D5]">
+                        <p className="text-xs text-[#DCEAF7]">
                           {activeHeroLook.category} · {activeHeroLook.colorTone}
                         </p>
                         <h2 className="font-editorial text-2xl font-semibold text-white mt-0.5">
@@ -248,7 +248,7 @@ export function BoutiquePage({
                       <button
                         type="button"
                         onClick={() => handleAdd(activeHeroLook)}
-                        className="px-4 py-2 text-xs font-medium bg-[#FAF8F5] text-[#261F1D] rounded-md hover:bg-[#EFE6D5] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                        className="px-4 py-2 text-xs font-medium bg-[#F4F9FD] text-[#1B2A3B] rounded-md hover:bg-[#DCEAF7] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                       >
                         Add · <span className="tabular-nums">{formatINR(activeHeroLook.price)}</span>
                       </button>
@@ -256,7 +256,7 @@ export function BoutiquePage({
                   </div>
 
                   {/* Interactive Lookbook Switcher */}
-                  <div className="grid grid-cols-3 divide-x divide-[#E6DED5] border-t border-[#E6DED5] bg-[#FAF8F5]">
+                  <div className="grid grid-cols-3 divide-x divide-[#CADCEB] border-t border-[#CADCEB] bg-[#EEF5FB]">
                     {heroLooks.map((look, idx) => (
                       <button
                         key={look.sku}
@@ -264,11 +264,11 @@ export function BoutiquePage({
                         onClick={() => setHeroLookIndex(idx)}
                         className={`px-3 py-3 text-left transition-colors cursor-pointer ${
                           idx === heroLookIndex
-                            ? 'bg-white text-[#261F1D]'
-                            : 'text-[#655B55] hover:bg-white/60 hover:text-[#261F1D]'
+                            ? 'bg-white text-[#1B2A3B]'
+                            : 'text-[#4F647A] hover:bg-white/70 hover:text-[#1B2A3B]'
                         }`}
                       >
-                        <span className="block text-[11px] font-mono tabular-nums text-[#8F6F3D]">
+                        <span className="block text-[11px] font-mono tabular-nums text-[#376086]">
                           0{idx + 1}. {look.colorTone}
                         </span>
                         <span className="block text-xs font-medium truncate mt-0.5">
@@ -289,12 +289,12 @@ export function BoutiquePage({
         id="boutique-collection"
         className="max-w-[1280px] mx-auto px-6 sm:px-8 py-14 lg:py-16"
       >
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#E6DED5]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#CADCEB]">
           <div>
-            <p className="text-xs font-medium tracking-[0.16em] text-[#8F6F3D]">
+            <p className="text-xs font-medium tracking-[0.16em] text-[#376086]">
               Boutique Collection
             </p>
-            <h2 className="font-editorial text-3xl sm:text-4xl font-semibold text-[#261F1D] mt-1.5">
+            <h2 className="font-editorial text-3xl sm:text-4xl font-semibold text-[#1B2A3B] mt-1.5">
               Curated Atelier Pieces
             </h2>
           </div>
@@ -302,7 +302,7 @@ export function BoutiquePage({
           {/* Search Field */}
           <div className="relative w-full md:w-80">
             <Search
-              className="w-4 h-4 text-[#655B55] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              className="w-4 h-4 text-[#4F647A] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
               aria-hidden="true"
             />
             <input
@@ -311,14 +311,14 @@ export function BoutiquePage({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search silk, cashmere, SKU..."
               aria-label="Search boutique collection"
-              className="w-full pl-10 pr-9 py-2.5 text-sm bg-white border border-[#E6DED5] rounded-md text-[#261F1D] placeholder:text-[#8E837B] focus:border-[#B08D57] focus:outline-none transition-colors"
+              className="w-full pl-10 pr-9 py-2.5 text-sm bg-white border border-[#CADCEB] rounded-md text-[#1B2A3B] placeholder:text-[#7890A8] focus:border-[#4A7BA7] focus:outline-none transition-colors"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
                 aria-label="Clear search"
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#655B55] hover:text-[#261F1D] cursor-pointer"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#4F647A] hover:text-[#1B2A3B] cursor-pointer"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -332,7 +332,7 @@ export function BoutiquePage({
           <div
             role="tablist"
             aria-label="Filter by category"
-            className="flex flex-wrap items-center gap-1.5 p-1 bg-[#F3EEE8] rounded-lg w-fit"
+            className="flex flex-wrap items-center gap-1.5 p-1 bg-[#E1EDF7] rounded-lg w-fit"
           >
             {BOUTIQUE_CATEGORIES.map((category) => {
               const active = selectedCategory === category;
@@ -345,8 +345,8 @@ export function BoutiquePage({
                   onClick={() => setSelectedCategory(category)}
                   className={`px-3.5 py-2 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     active
-                      ? 'bg-white text-[#261F1D] shadow-xs'
-                      : 'text-[#655B55] hover:text-[#261F1D]'
+                      ? 'bg-white text-[#1B2A3B] shadow-xs'
+                      : 'text-[#4F647A] hover:text-[#1B2A3B]'
                   }`}
                 >
                   {category}
@@ -357,7 +357,7 @@ export function BoutiquePage({
 
           {/* Secondary Filter Controls: Pastel Tone, Max Price, Sort */}
           <div className="flex flex-wrap items-center gap-3">
-            <div className="inline-flex items-center gap-2 text-xs text-[#655B55]">
+            <div className="inline-flex items-center gap-2 text-xs text-[#4F647A]">
               <SlidersHorizontal className="w-3.5 h-3.5" aria-hidden="true" />
               <label htmlFor="tone-filter" className="sr-only">
                 Pastel Tone
@@ -366,7 +366,7 @@ export function BoutiquePage({
                 id="tone-filter"
                 value={selectedTone}
                 onChange={(e) => setSelectedTone(e.target.value)}
-                className="bg-white border border-[#E6DED5] rounded-md px-3 py-2 text-xs font-medium text-[#261F1D] focus:border-[#B08D57] focus:outline-none cursor-pointer"
+                className="bg-white border border-[#CADCEB] rounded-md px-3 py-2 text-xs font-medium text-[#1B2A3B] focus:border-[#4A7BA7] focus:outline-none cursor-pointer"
               >
                 {BOUTIQUE_TONES.map((tone) => (
                   <option key={tone} value={tone}>
@@ -376,9 +376,9 @@ export function BoutiquePage({
               </select>
             </div>
 
-            <div className="inline-flex items-center gap-2 bg-white border border-[#E6DED5] rounded-md px-3 py-1.5">
-              <label htmlFor="price-ceiling" className="text-xs text-[#655B55] whitespace-nowrap">
-                Up to <span className="font-mono tabular-nums text-[#261F1D]">{formatINR(maxPrice)}</span>
+            <div className="inline-flex items-center gap-2 bg-white border border-[#CADCEB] rounded-md px-3 py-1.5">
+              <label htmlFor="price-ceiling" className="text-xs text-[#4F647A] whitespace-nowrap">
+                Up to <span className="font-mono tabular-nums text-[#1B2A3B]">{formatINR(maxPrice)}</span>
               </label>
               <input
                 id="price-ceiling"
@@ -388,7 +388,7 @@ export function BoutiquePage({
                 step={1000}
                 value={maxPrice}
                 onChange={(e) => setMaxPrice(Number(e.target.value))}
-                className="w-24 accent-[#B08D57] cursor-pointer"
+                className="w-24 accent-[#4A7BA7] cursor-pointer"
               />
             </div>
 
@@ -401,7 +401,7 @@ export function BoutiquePage({
               onChange={(e) =>
                 setSortBy(e.target.value as 'featured' | 'price-asc' | 'price-desc')
               }
-              className="bg-white border border-[#E6DED5] rounded-md px-3 py-2 text-xs font-medium text-[#261F1D] focus:border-[#B08D57] focus:outline-none cursor-pointer"
+              className="bg-white border border-[#CADCEB] rounded-md px-3 py-2 text-xs font-medium text-[#1B2A3B] focus:border-[#4A7BA7] focus:outline-none cursor-pointer"
             >
               <option value="featured">Sort: Atelier Featured</option>
               <option value="price-asc">Price: Low to High</option>
@@ -412,7 +412,7 @@ export function BoutiquePage({
               <button
                 type="button"
                 onClick={resetFilters}
-                className="text-xs font-medium text-[#8F6F3D] hover:text-[#261F1D] underline underline-offset-4 cursor-pointer whitespace-nowrap"
+                className="text-xs font-medium text-[#376086] hover:text-[#1B2A3B] underline underline-offset-4 cursor-pointer whitespace-nowrap"
               >
                 Reset filters
               </button>
@@ -426,29 +426,29 @@ export function BoutiquePage({
             {[1, 2, 3, 4, 5, 6].map((slot) => (
               <div
                 key={slot}
-                className="bg-white border border-[#E6DED5] rounded-lg overflow-hidden animate-pulse"
+                className="bg-white border border-[#CADCEB] rounded-lg overflow-hidden animate-pulse"
               >
-                <div className="aspect-[4/3] bg-[#F3EEE8]" />
+                <div className="aspect-[4/3] bg-[#E1EDF7]" />
                 <div className="p-6 space-y-3">
-                  <div className="h-3 w-1/2 bg-[#F3EEE8] rounded" />
-                  <div className="h-6 w-3/4 bg-[#F3EEE8] rounded" />
-                  <div className="h-4 w-1/3 bg-[#F3EEE8] rounded" />
+                  <div className="h-3 w-1/2 bg-[#E1EDF7] rounded" />
+                  <div className="h-6 w-3/4 bg-[#E1EDF7] rounded" />
+                  <div className="h-4 w-1/3 bg-[#E1EDF7] rounded" />
                 </div>
               </div>
             ))}
           </div>
         ) : filteredProducts.length === 0 ? (
-          <div className="bg-white border border-[#E6DED5] rounded-lg p-12 text-center my-4">
-            <h3 className="font-editorial text-2xl font-semibold text-[#261F1D]">
+          <div className="bg-white border border-[#CADCEB] rounded-lg p-12 text-center my-4">
+            <h3 className="font-editorial text-2xl font-semibold text-[#1B2A3B]">
               No atelier pieces match your current filters
             </h3>
-            <p className="text-sm text-[#655B55] mt-2">
+            <p className="text-sm text-[#4F647A] mt-2">
               Try broadening your search keyword, pastel shade, or price range.
             </p>
             <button
               type="button"
               onClick={resetFilters}
-              className="mt-5 px-5 py-2.5 text-sm font-medium bg-[#261F1D] text-[#FAF8F5] rounded-md hover:bg-[#3A2F2C] transition-colors cursor-pointer"
+              className="mt-5 px-5 py-2.5 text-sm font-medium bg-[#1B2A3B] text-[#F4F9FD] rounded-md hover:bg-[#2A3F57] transition-colors cursor-pointer"
             >
               Show All Pieces
             </button>
@@ -462,10 +462,10 @@ export function BoutiquePage({
               return (
                 <article
                   key={product.sku}
-                  className="group bg-white border border-[#E6DED5] rounded-lg overflow-hidden flex flex-col transition-transform duration-200 hover:-translate-y-0.5"
+                  className="group bg-white border border-[#CADCEB] rounded-lg overflow-hidden flex flex-col transition-transform duration-200 hover:-translate-y-0.5"
                 >
                   {/* Uniform 4:3 Studio Photograph */}
-                  <div className="relative aspect-[4/3] bg-[#F3EEE8] overflow-hidden">
+                  <div className="relative aspect-[4/3] bg-[#E1EDF7] overflow-hidden">
                     <BoutiqueImage
                       src={product.imageUrl}
                       alt={product.name}
@@ -477,36 +477,36 @@ export function BoutiquePage({
                   {/* Identical Field Order Across Every Card */}
                   <div className="p-6 flex-1 flex flex-col justify-between gap-5">
                     <div>
-                      <div className="flex items-center gap-2 text-xs text-[#655B55]">
+                      <div className="flex items-center gap-2 text-xs text-[#4F647A]">
                         <span>{product.category}</span>
                         <span aria-hidden="true">·</span>
                         <span>{product.colorTone}</span>
                       </div>
 
                       <div className="mt-2 flex items-baseline justify-between gap-3">
-                        <h3 className="font-editorial text-[22px] font-semibold text-[#261F1D] leading-snug">
+                        <h3 className="font-editorial text-[22px] font-semibold text-[#1B2A3B] leading-snug">
                           {product.name}
                         </h3>
                       </div>
 
                       <div className="mt-2 flex items-center justify-between text-sm">
-                        <span className="font-semibold tabular-nums text-[#261F1D]">
+                        <span className="font-semibold tabular-nums text-[#1B2A3B]">
                           {formatINR(product.price)}
                         </span>
-                        <span className="text-xs text-[#655B55] tabular-nums">
+                        <span className="text-xs text-[#4F647A] tabular-nums">
                           HSN {product.hsnCode} · GST {product.gstRate}%
                         </span>
                       </div>
 
-                      <p className="mt-3 text-xs text-[#655B55] leading-relaxed line-clamp-2">
+                      <p className="mt-3 text-xs text-[#4F647A] leading-relaxed line-clamp-2">
                         {product.fabric}
                       </p>
                     </div>
 
-                    <div className="space-y-3 pt-4 border-t border-[#E6DED5]">
+                    <div className="space-y-3 pt-4 border-t border-[#CADCEB]">
                       {/* Size Selector */}
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs text-[#655B55]">Size</span>
+                        <span className="text-xs text-[#4F647A]">Size</span>
                         <div className="flex items-center gap-1.5">
                           {product.sizes.map((size) => (
                             <button
@@ -515,8 +515,8 @@ export function BoutiquePage({
                               onClick={() => handleSelectSize(product.sku, size)}
                               className={`min-w-8 px-2 py-1 text-xs font-medium rounded border transition-colors cursor-pointer ${
                                 activeSize === size
-                                  ? 'bg-[#F6E9EC] border-[#B08D57] text-[#261F1D]'
-                                  : 'bg-[#FAF8F5] border-[#E6DED5] text-[#655B55] hover:border-[#B08D57]'
+                                  ? 'bg-[#DCEAF7] border-[#4A7BA7] text-[#1B2A3B]'
+                                  : 'bg-[#F4F8FC] border-[#CADCEB] text-[#4F647A] hover:border-[#4A7BA7]'
                               }`}
                             >
                               {size}
@@ -532,18 +532,18 @@ export function BoutiquePage({
                           onClick={() => handleAdd(product)}
                           className={`flex-1 py-2.5 px-4 text-xs font-medium rounded-md inline-flex items-center justify-center gap-2 transition-colors cursor-pointer whitespace-nowrap ${
                             isJustAdded
-                              ? 'bg-[#ECF2ED] text-[#261F1D] border border-[#A8BCA9]'
-                              : 'bg-[#261F1D] text-[#FAF8F5] hover:bg-[#3A2F2C]'
+                              ? 'bg-[#DCEAF7] text-[#1B2A3B] border border-[#8EB4D6]'
+                              : 'bg-[#1B2A3B] text-[#F4F9FD] hover:bg-[#2A3F57]'
                           }`}
                         >
                           {isJustAdded ? (
                             <>
-                              <Check className="w-3.5 h-3.5 text-[#3B6B46]" />
+                              <Check className="w-3.5 h-3.5 text-[#2C5D87]" />
                               <span>Added to Bag</span>
                             </>
                           ) : (
                             <>
-                              <ShoppingBag className="w-3.5 h-3.5 text-[#DFC2C8]" />
+                              <ShoppingBag className="w-3.5 h-3.5 text-[#BDD6EC]" />
                               <span>Add to Bag</span>
                             </>
                           )}
@@ -552,7 +552,7 @@ export function BoutiquePage({
                         <button
                           type="button"
                           onClick={() => setDetailProduct(product)}
-                          className="py-2.5 px-3.5 text-xs font-medium text-[#261F1D] bg-[#FAF8F5] border border-[#E6DED5] rounded-md hover:border-[#B08D57] transition-colors cursor-pointer whitespace-nowrap"
+                          className="py-2.5 px-3.5 text-xs font-medium text-[#1B2A3B] bg-[#F4F8FC] border border-[#CADCEB] rounded-md hover:border-[#4A7BA7] transition-colors cursor-pointer whitespace-nowrap"
                         >
                           Details
                         </button>
@@ -567,33 +567,33 @@ export function BoutiquePage({
       </section>
 
       {/* Section 3: Quiet Atelier Standards & Craftsmanship */}
-      <section className="border-t border-[#E6DED5] bg-[#F3EEE8]/55">
+      <section className="border-t border-[#CADCEB] bg-[#E1EDF7]/75">
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-[#E6DED5]">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-[#CADCEB]">
             <div className="pt-4 md:pt-0 md:pr-6">
-              <p className="text-xs font-mono text-[#8F6F3D]">01. Craftsmanship</p>
-              <h3 className="font-editorial text-2xl font-semibold text-[#261F1D] mt-1.5">
+              <p className="text-xs font-mono text-[#376086]">01. Craftsmanship</p>
+              <h3 className="font-editorial text-2xl font-semibold text-[#1B2A3B] mt-1.5">
                 Natural Heritage Fibers
               </h3>
-              <p className="text-sm text-[#655B55] mt-2 leading-relaxed">
+              <p className="text-sm text-[#4F647A] mt-2 leading-relaxed">
                 Grade-6A mulberry silk, double-faced Mongolian cashmere, and hand-rolled Como twill cut in small atelier runs.
               </p>
             </div>
             <div className="pt-6 md:pt-0 md:px-6">
-              <p className="text-xs font-mono text-[#8F6F3D]">02. Transparent Billing</p>
-              <h3 className="font-editorial text-2xl font-semibold text-[#261F1D] mt-1.5">
+              <p className="text-xs font-mono text-[#376086]">02. Transparent Billing</p>
+              <h3 className="font-editorial text-2xl font-semibold text-[#1B2A3B] mt-1.5">
                 Automated GST Tax Invoices
               </h3>
-              <p className="text-sm text-[#655B55] mt-2 leading-relaxed">
+              <p className="text-sm text-[#4F647A] mt-2 leading-relaxed">
                 HSN-coded line items with live CGST/SGST or IGST calculation, privilege codes, and instant downloadable PDF receipts.
               </p>
             </div>
             <div className="pt-6 md:pt-0 md:pl-6">
-              <p className="text-xs font-mono text-[#8F6F3D]">03. White-Glove Care</p>
-              <h3 className="font-editorial text-2xl font-semibold text-[#261F1D] mt-1.5">
+              <p className="text-xs font-mono text-[#376086]">03. White-Glove Care</p>
+              <h3 className="font-editorial text-2xl font-semibold text-[#1B2A3B] mt-1.5">
                 Complimentary Atelier Delivery
               </h3>
-              <p className="text-sm text-[#655B55] mt-2 leading-relaxed">
+              <p className="text-sm text-[#4F647A] mt-2 leading-relaxed">
                 Dispatched in signature ivory garment boxes with complimentary standard courier or next-day express couture shipping.
               </p>
             </div>
@@ -615,16 +615,16 @@ export function BoutiquePage({
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setDetailProduct(null)}
-              className="fixed inset-0 bg-[#261F1D]/45 backdrop-blur-[2px]"
+              className="fixed inset-0 bg-[#1B2A3B]/45 backdrop-blur-[2px]"
             />
             <motion.div
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.98 }}
               transition={{ duration: 0.18 }}
-              className="relative z-10 w-full max-w-3xl bg-[#FAF8F5] border border-[#E6DED5] rounded-lg overflow-hidden grid grid-cols-1 md:grid-cols-2"
+              className="relative z-10 w-full max-w-3xl bg-[#EEF5FB] border border-[#CADCEB] rounded-lg overflow-hidden grid grid-cols-1 md:grid-cols-2"
             >
-              <div className="aspect-[4/3] md:aspect-auto md:h-full bg-[#F3EEE8]">
+              <div className="aspect-[4/3] md:aspect-auto md:h-full bg-[#E1EDF7]">
                 <BoutiqueImage
                   src={detailProduct.imageUrl}
                   alt={detailProduct.name}
@@ -636,48 +636,48 @@ export function BoutiquePage({
               <div className="p-6 sm:p-8 flex flex-col justify-between">
                 <div>
                   <div className="flex items-start justify-between gap-4">
-                    <p className="text-xs text-[#655B55]">
+                    <p className="text-xs text-[#4F647A]">
                       {detailProduct.category} · {detailProduct.colorTone}
                     </p>
                     <button
                       type="button"
                       onClick={() => setDetailProduct(null)}
                       aria-label="Close product details"
-                      className="p-1 text-[#655B55] hover:text-[#261F1D] cursor-pointer"
+                      className="p-1 text-[#4F647A] hover:text-[#1B2A3B] cursor-pointer"
                     >
                       <X className="w-5 h-5" />
                     </button>
                   </div>
 
-                  <h3 className="font-editorial text-3xl font-semibold text-[#261F1D] mt-2">
+                  <h3 className="font-editorial text-3xl font-semibold text-[#1B2A3B] mt-2">
                     {detailProduct.name}
                   </h3>
 
-                  <p className="text-lg font-semibold tabular-nums text-[#261F1D] mt-2">
+                  <p className="text-lg font-semibold tabular-nums text-[#1B2A3B] mt-2">
                     {formatINR(detailProduct.price)}
                   </p>
 
-                  <p className="text-sm text-[#655B55] mt-4 leading-relaxed">
+                  <p className="text-sm text-[#4F647A] mt-4 leading-relaxed">
                     {detailProduct.description}
                   </p>
 
-                  <div className="mt-5 pt-4 border-t border-[#E6DED5] space-y-1.5 text-xs text-[#655B55]">
+                  <div className="mt-5 pt-4 border-t border-[#CADCEB] space-y-1.5 text-xs text-[#4F647A]">
                     <p>
-                      <span className="text-[#261F1D] font-medium">Composition:</span>{' '}
+                      <span className="text-[#1B2A3B] font-medium">Composition:</span>{' '}
                       {detailProduct.fabric}
                     </p>
                     <p className="tabular-nums">
-                      <span className="text-[#261F1D] font-medium">SKU / HSN:</span>{' '}
+                      <span className="text-[#1B2A3B] font-medium">SKU / HSN:</span>{' '}
                       {detailProduct.sku} · HSN {detailProduct.hsnCode} (GST {detailProduct.gstRate}%)
                     </p>
                     <p className="tabular-nums">
-                      <span className="text-[#261F1D] font-medium">Availability:</span>{' '}
+                      <span className="text-[#1B2A3B] font-medium">Availability:</span>{' '}
                       {detailProduct.stock} pieces in Mumbai Pavilion
                     </p>
                   </div>
 
                   <div className="mt-5">
-                    <span className="block text-xs font-medium text-[#261F1D] mb-2">
+                    <span className="block text-xs font-medium text-[#1B2A3B] mb-2">
                       Select Size
                     </span>
                     <div className="flex flex-wrap gap-2">
@@ -690,8 +690,8 @@ export function BoutiquePage({
                             onClick={() => handleSelectSize(detailProduct.sku, size)}
                             className={`min-w-10 px-3 py-1.5 text-xs font-medium rounded border transition-colors cursor-pointer ${
                               active
-                                ? 'bg-[#F6E9EC] border-[#B08D57] text-[#261F1D]'
-                                : 'bg-white border-[#E6DED5] text-[#655B55] hover:border-[#B08D57]'
+                                ? 'bg-[#DCEAF7] border-[#4A7BA7] text-[#1B2A3B]'
+                                : 'bg-white border-[#CADCEB] text-[#4F647A] hover:border-[#4A7BA7]'
                             }`}
                           >
                             {size}
@@ -702,14 +702,14 @@ export function BoutiquePage({
                   </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-[#E6DED5] flex items-center gap-3">
+                <div className="mt-6 pt-4 border-t border-[#CADCEB] flex items-center gap-3">
                   <button
                     type="button"
                     onClick={() => {
                       handleAdd(detailProduct);
                       setDetailProduct(null);
                     }}
-                    className="flex-1 py-3 px-5 bg-[#261F1D] text-[#FAF8F5] text-sm font-medium rounded-md hover:bg-[#3A2F2C] transition-colors cursor-pointer"
+                    className="flex-1 py-3 px-5 bg-[#1B2A3B] text-[#F4F9FD] text-sm font-medium rounded-md hover:bg-[#2A3F57] transition-colors cursor-pointer"
                   >
                     Add to Bag
                   </button>
@@ -720,7 +720,7 @@ export function BoutiquePage({
                       setDetailProduct(null);
                       onGoToBilling();
                     }}
-                    className="py-3 px-4 bg-[#F6E9EC] text-[#261F1D] border border-[#DFC2C8] text-sm font-medium rounded-md hover:bg-[#EFE6D5] transition-colors cursor-pointer whitespace-nowrap"
+                    className="py-3 px-4 bg-[#DCEAF7] text-[#1B2A3B] border border-[#BDD6EC] text-sm font-medium rounded-md hover:bg-[#CFE2F4] transition-colors cursor-pointer whitespace-nowrap"
                   >
                     Buy &amp; Bill
                   </button>

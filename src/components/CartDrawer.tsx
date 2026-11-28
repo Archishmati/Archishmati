@@ -51,7 +51,7 @@ export function CartDrawer({
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             onClick={onClose}
-            className="fixed inset-0 bg-[#261F1D]/35 backdrop-blur-[2px]"
+            className="fixed inset-0 bg-[#1B2A3B]/35 backdrop-blur-[2px]"
           />
 
           <motion.aside
@@ -59,14 +59,14 @@ export function CartDrawer({
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
-            className="relative z-10 w-full max-w-md bg-[#FAF8F5] h-full flex flex-col border-l border-[#E6DED5]"
+            className="relative z-10 w-full max-w-md bg-[#EEF5FB] h-full flex flex-col border-l border-[#CADCEB]"
           >
-            <div className="px-6 py-5 border-b border-[#E6DED5] flex items-center justify-between">
+            <div className="px-6 py-5 border-b border-[#CADCEB] flex items-center justify-between">
               <div>
-                <h2 className="font-editorial text-2xl font-semibold text-[#261F1D]">
+                <h2 className="font-editorial text-2xl font-semibold text-[#1B2A3B]">
                   Shopping Bag
                 </h2>
-                <p className="text-xs text-[#655B55] mt-0.5 tabular-nums">
+                <p className="text-xs text-[#4F647A] mt-0.5 tabular-nums">
                   {items.reduce((acc, i) => acc + i.quantity, 0)} piece
                   {items.reduce((acc, i) => acc + i.quantity, 0) === 1 ? '' : 's'} selected
                 </p>
@@ -75,25 +75,25 @@ export function CartDrawer({
                 type="button"
                 onClick={onClose}
                 aria-label="Close shopping bag"
-                className="w-10 h-10 inline-flex items-center justify-center rounded-md text-[#655B55] hover:text-[#261F1D] hover:bg-[#F3EEE8] transition-colors cursor-pointer"
+                className="w-10 h-10 inline-flex items-center justify-center rounded-md text-[#4F647A] hover:text-[#1B2A3B] hover:bg-[#E1EDF7] transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            <div className="flex-1 overflow-y-auto px-6 py-5 divide-y divide-[#E6DED5]">
+            <div className="flex-1 overflow-y-auto px-6 py-5 divide-y divide-[#CADCEB]">
               {items.length === 0 ? (
                 <div className="h-full flex flex-col items-center justify-center text-center py-12">
-                  <p className="font-editorial text-2xl text-[#261F1D]">
+                  <p className="font-editorial text-2xl text-[#1B2A3B]">
                     Your bag is currently empty
                   </p>
-                  <p className="text-sm text-[#655B55] mt-2 max-w-xs leading-relaxed">
+                  <p className="text-sm text-[#4F647A] mt-2 max-w-xs leading-relaxed">
                     Select garments or accessories from the boutique collection to prepare your personalized GST invoice.
                   </p>
                   <button
                     type="button"
                     onClick={onClose}
-                    className="mt-6 px-5 py-2.5 text-sm font-medium bg-[#261F1D] text-[#FAF8F5] rounded-md hover:bg-[#3A2F2C] transition-colors cursor-pointer"
+                    className="mt-6 px-5 py-2.5 text-sm font-medium bg-[#1B2A3B] text-[#F4F9FD] rounded-md hover:bg-[#2A3F57] transition-colors cursor-pointer"
                   >
                     Continue Browsing
                   </button>
@@ -104,7 +104,7 @@ export function CartDrawer({
                     key={`${item.product.sku}-${item.size}`}
                     className="py-5 first:pt-0 flex gap-4"
                   >
-                    <div className="w-20 h-20 rounded-md overflow-hidden bg-[#F3EEE8] shrink-0 border border-[#E6DED5]">
+                    <div className="w-20 h-20 rounded-md overflow-hidden bg-[#E1EDF7] shrink-0 border border-[#CADCEB]">
                       <img
                         src={item.product.imageUrl}
                         alt={item.product.name}
@@ -114,46 +114,46 @@ export function CartDrawer({
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-start justify-between gap-2">
-                        <h3 className="font-editorial text-lg font-semibold text-[#261F1D] leading-snug truncate">
+                        <h3 className="font-editorial text-lg font-semibold text-[#1B2A3B] leading-snug truncate">
                           {item.product.name}
                         </h3>
                         <button
                           type="button"
                           onClick={() => onRemove(item.product.sku, item.size)}
                           aria-label={`Remove ${item.product.name}`}
-                          className="p-1 text-[#655B55] hover:text-[#8E3B46] transition-colors cursor-pointer shrink-0"
+                          className="p-1 text-[#4F647A] hover:text-[#9E3A47] transition-colors cursor-pointer shrink-0"
                         >
                           <Trash2 className="w-4 h-4" />
                         </button>
                       </div>
-                      <p className="text-xs text-[#655B55] mt-0.5">
+                      <p className="text-xs text-[#4F647A] mt-0.5">
                         Size {item.size} · {item.product.colorTone} · GST {item.product.gstRate}%
                       </p>
 
                       <div className="mt-3 flex items-center justify-between gap-3">
-                        <div className="inline-flex items-center border border-[#E6DED5] rounded-md bg-white">
+                        <div className="inline-flex items-center border border-[#CADCEB] rounded-md bg-white">
                           <button
                             type="button"
                             onClick={() => onUpdateQty(item.product.sku, item.size, -1)}
                             aria-label="Decrease quantity"
-                            className="w-8 h-8 inline-flex items-center justify-center text-[#261F1D] hover:bg-[#F3EEE8] transition-colors cursor-pointer"
+                            className="w-8 h-8 inline-flex items-center justify-center text-[#1B2A3B] hover:bg-[#E1EDF7] transition-colors cursor-pointer"
                           >
                             <Minus className="w-3.5 h-3.5" />
                           </button>
-                          <span className="w-8 text-center text-xs font-medium tabular-nums text-[#261F1D]">
+                          <span className="w-8 text-center text-xs font-medium tabular-nums text-[#1B2A3B]">
                             {item.quantity}
                           </span>
                           <button
                             type="button"
                             onClick={() => onUpdateQty(item.product.sku, item.size, 1)}
                             aria-label="Increase quantity"
-                            className="w-8 h-8 inline-flex items-center justify-center text-[#261F1D] hover:bg-[#F3EEE8] transition-colors cursor-pointer"
+                            className="w-8 h-8 inline-flex items-center justify-center text-[#1B2A3B] hover:bg-[#E1EDF7] transition-colors cursor-pointer"
                           >
                             <Plus className="w-3.5 h-3.5" />
                           </button>
                         </div>
 
-                        <span className="text-sm font-medium tabular-nums text-[#261F1D]">
+                        <span className="text-sm font-medium tabular-nums text-[#1B2A3B]">
                           {formatINR(item.product.price * item.quantity)}
                         </span>
                       </div>
@@ -164,18 +164,18 @@ export function CartDrawer({
             </div>
 
             {items.length > 0 && (
-              <div className="px-6 py-5 bg-white border-t border-[#E6DED5] space-y-3">
-                <div className="flex items-center justify-between text-sm text-[#655B55]">
+              <div className="px-6 py-5 bg-white border-t border-[#CADCEB] space-y-3">
+                <div className="flex items-center justify-between text-sm text-[#4F647A]">
                   <span>Subtotal</span>
-                  <span className="tabular-nums text-[#261F1D] font-medium">
+                  <span className="tabular-nums text-[#1B2A3B] font-medium">
                     {formatINR(subtotal)}
                   </span>
                 </div>
-                <div className="flex items-center justify-between text-xs text-[#655B55]">
+                <div className="flex items-center justify-between text-xs text-[#4F647A]">
                   <span>Estimated GST (12%–18%)</span>
                   <span className="tabular-nums">{formatINR(estimatedGst)}</span>
                 </div>
-                <div className="pt-2 border-t border-[#E6DED5] flex items-center justify-between text-sm font-semibold text-[#261F1D]">
+                <div className="pt-2 border-t border-[#CADCEB] flex items-center justify-between text-sm font-semibold text-[#1B2A3B]">
                   <span>Estimated Total</span>
                   <span className="tabular-nums text-base">
                     {formatINR(subtotal + estimatedGst)}
@@ -187,10 +187,10 @@ export function CartDrawer({
                     onClose();
                     onProceedToBilling();
                   }}
-                  className="w-full mt-2 py-3 px-5 bg-[#261F1D] text-[#FAF8F5] text-sm font-medium rounded-md hover:bg-[#3A2F2C] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full mt-2 py-3 px-5 bg-[#1B2A3B] text-[#F4F9FD] text-sm font-medium rounded-md hover:bg-[#2A3F57] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>Proceed to Billing &amp; Invoice</span>
-                  <ArrowRight className="w-4 h-4 text-[#DFC2C8]" />
+                  <ArrowRight className="w-4 h-4 text-[#BDD6EC]" />
                 </button>
               </div>
             )}

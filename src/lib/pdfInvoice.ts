@@ -198,24 +198,24 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
   const pageWidth = doc.internal.pageSize.getWidth();
   const margin = 42;
 
-  // Soft ivory header panel
-  doc.setFillColor(250, 248, 245);
+  // Soft pastel blue header panel
+  doc.setFillColor(238, 245, 251);
   doc.rect(0, 0, pageWidth, 122, 'F');
 
-  // Subtle champagne accent line
-  doc.setDrawColor(176, 141, 87);
+  // Subtle slate blue accent line
+  doc.setDrawColor(74, 123, 167);
   doc.setLineWidth(1.2);
   doc.line(margin, 122, pageWidth - margin, 122);
 
   // Brand title
   doc.setFont('times', 'bold');
   doc.setFontSize(26);
-  doc.setTextColor(38, 31, 29);
+  doc.setTextColor(27, 42, 59);
   doc.text(ATELIER_INFO.brandName, margin, 48);
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(9);
-  doc.setTextColor(101, 91, 85);
+  doc.setTextColor(79, 100, 122);
   doc.text(ATELIER_INFO.legalName, margin, 64);
   doc.text(ATELIER_INFO.address, margin, 77);
   doc.text(
@@ -227,19 +227,19 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
   // Right invoice title & meta
   doc.setFont('times', 'bold');
   doc.setFontSize(16);
-  doc.setTextColor(143, 111, 61);
+  doc.setTextColor(55, 96, 134);
   doc.text('TAX INVOICE', pageWidth - margin, 44, { align: 'right' });
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(9);
-  doc.setTextColor(38, 31, 29);
+  doc.setTextColor(27, 42, 59);
   doc.text(`Invoice No: ${docData.invoiceNumber}`, pageWidth - margin, 62, {
     align: 'right',
   });
   doc.text(`Date: ${docData.invoiceDate}`, pageWidth - margin, 75, {
     align: 'right',
   });
-  doc.setTextColor(101, 91, 85);
+  doc.setTextColor(79, 100, 122);
   doc.text(`Status: ${docData.statusLabel}`, pageWidth - margin, 88, {
     align: 'right',
   });
@@ -248,19 +248,19 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
   let currentY = 148;
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(9);
-  doc.setTextColor(143, 111, 61);
+  doc.setTextColor(55, 96, 134);
   doc.text('BILLED TO', margin, currentY);
   doc.text('PAYMENT & LOGISTICS', pageWidth / 2 + 20, currentY);
 
   currentY += 15;
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(10.5);
-  doc.setTextColor(38, 31, 29);
+  doc.setTextColor(27, 42, 59);
   doc.text(docData.customerName, margin, currentY);
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(9);
-  doc.setTextColor(68, 60, 56);
+  doc.setTextColor(58, 77, 98);
   const addressLine = [
     docData.customerCity,
     docData.customerState,
@@ -342,15 +342,15 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
       font: 'helvetica',
       fontSize: 8.5,
       cellPadding: 7,
-      textColor: [38, 31, 29],
-      lineColor: [230, 222, 213],
+      textColor: [27, 42, 59],
+      lineColor: [202, 220, 235],
       lineWidth: 0.5,
     },
     headStyles: {
-      fillColor: [246, 233, 236],
-      textColor: [38, 31, 29],
+      fillColor: [220, 234, 247],
+      textColor: [27, 42, 59],
       fontStyle: 'bold',
-      lineColor: [223, 194, 200],
+      lineColor: [189, 214, 236],
       lineWidth: 0.6,
     },
     columnStyles: {
@@ -364,7 +364,7 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
       7: { halign: 'right', fontStyle: 'bold' },
     },
     alternateRowStyles: {
-      fillColor: [252, 250, 248],
+      fillColor: [246, 250, 254],
     },
   });
 
@@ -411,22 +411,22 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
   doc.setFontSize(9);
 
   for (const [label, value] of rows) {
-    doc.setTextColor(101, 91, 85);
+    doc.setTextColor(79, 100, 122);
     doc.text(label, labelX, yCursor);
-    doc.setTextColor(38, 31, 29);
+    doc.setTextColor(27, 42, 59);
     doc.text(value, valX, yCursor, { align: 'right' });
     yCursor += 16;
   }
 
   // Grand total divider and highlight
-  doc.setDrawColor(176, 141, 87);
+  doc.setDrawColor(74, 123, 167);
   doc.setLineWidth(0.8);
   doc.line(labelX, yCursor - 4, valX, yCursor - 4);
 
   yCursor += 14;
   doc.setFont('times', 'bold');
   doc.setFontSize(13);
-  doc.setTextColor(38, 31, 29);
+  doc.setTextColor(27, 42, 59);
   doc.text('Grand Total', labelX, yCursor);
   doc.text(formatPdfCurrency(docData.summary.grandTotal), valX, yCursor, {
     align: 'right',
@@ -436,23 +436,23 @@ export function downloadInvoicePdf(docData: InvoiceDocumentData): void {
   if (docData.notes) {
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(8.5);
-    doc.setTextColor(143, 111, 61);
+    doc.setTextColor(55, 96, 134);
     doc.text('ATELIER NOTES', margin, summaryStartY);
     doc.setFont('helvetica', 'normal');
-    doc.setTextColor(68, 60, 56);
+    doc.setTextColor(58, 77, 98);
     const wrapped = doc.splitTextToSize(docData.notes, 240);
     doc.text(wrapped, margin, summaryStartY + 14);
   }
 
   // Footer declaration
   const footerY = Math.max(yCursor + 54, 730);
-  doc.setDrawColor(230, 222, 213);
+  doc.setDrawColor(202, 220, 235);
   doc.setLineWidth(0.5);
   doc.line(margin, footerY, pageWidth - margin, footerY);
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8);
-  doc.setTextColor(101, 91, 85);
+  doc.setTextColor(79, 100, 122);
   doc.text(
     'Declaration: Certified that the particulars given above are true and correct under Indian GST regulations.',
     margin,

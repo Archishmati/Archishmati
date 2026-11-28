@@ -90,7 +90,7 @@ function EleganceBoutiqueApp() {
   const totalBagCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#261F1D]">
+    <div className="min-h-screen flex flex-col bg-[#EEF5FB] text-[#1B2A3B]">
       <Header
         activePage={activePage}
         onNavigate={handleNavigate}
@@ -142,10 +142,10 @@ function EleganceBoutiqueApp() {
         </AnimatePresence>
       </main>
 
-      <footer className="bg-[#FAF8F5] border-t border-[#E6DED5]">
-        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#655B55]">
+      <footer className="bg-[#E1EDF7]/75 border-t border-[#CADCEB]">
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#4F647A]">
           <div>
-            <span className="font-editorial text-lg font-semibold tracking-[0.2em] text-[#261F1D]">
+            <span className="font-editorial text-lg font-semibold tracking-[0.2em] text-[#1B2A3B]">
               ELEGANCE
             </span>
             <p className="mt-1">
@@ -157,14 +157,14 @@ function EleganceBoutiqueApp() {
             <button
               type="button"
               onClick={() => handleNavigate('boutique')}
-              className="hover:text-[#261F1D] transition-colors cursor-pointer"
+              className="hover:text-[#1B2A3B] transition-colors cursor-pointer"
             >
               Boutique
             </button>
             <button
               type="button"
               onClick={() => handleNavigate('billing')}
-              className="hover:text-[#261F1D] transition-colors cursor-pointer"
+              className="hover:text-[#1B2A3B] transition-colors cursor-pointer"
             >
               Billing &amp; Invoice
             </button>
